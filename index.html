@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - テクニカル体重分析</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 { font-size: 24px; }
+        h2 { font-size: 20px; margin-top: 30px; }
+        ul { padding-left: 20px; }
+    </style>
+</head>
+<body>
+    <h1>プライバシーポリシー</h1>
+    <p>最終更新日: 2026年2月21日</p>
+
+    <h2>1. はじめに</h2>
+    <p>テクニカル体重分析（以下「本アプリ」）は、ユーザーのプライバシーを尊重します。本プライバシーポリシーでは、本アプリが取り扱う情報とその使用方法について説明します。</p>
+
+    <h2>2. 収集する情報</h2>
+    <p>本アプリは、アプリの品質向上とバグ修正を目的として、以下の情報を自動的に収集します：</p>
+    <ul>
+        <li>クラッシュログ（アプリのエラー情報）</li>
+        <li>デバイス情報（OSバージョン、機種名、メーカー名）</li>
+        <li>アプリバージョン情報</li>
+    </ul>
+    <p>これらの情報は Google Firebase Crashlytics を通じて収集され、暗号化されて送信されます。</p>
+
+    <h2>3. 収集しない情報</h2>
+    <p>本アプリは以下の情報を収集しません：</p>
+    <ul>
+        <li>個人を特定できる情報（氏名、メールアドレスなど）</li>
+        <li>体重・体脂肪率などの健康データ</li>
+        <li>位置情報</li>
+        <li>連絡先情報</li>
+    </ul>
+
+    <h2>4. Health Connect との連携について</h2>
+    <p>本アプリは Android の Health Connect と連携し、体重データの読み取りおよび書き込みを行います。</p>
+    <ul>
+        <li>Health Connect から取得した体重データは、端末内のデータベースにのみ保存されます</li>
+        <li>健康データが外部サーバーへ送信されることは一切ありません</li>
+        <li>Health Connect の権限はいつでも Android 設定画面から取り消すことができます</li>
+        <li>Health Connect のデータ利用は <a href="https://developer.android.com/health-and-fitness/guides/health-connect/plan/data-policy" target="_blank">Health Connect Permissions Policy</a> に準拠しています</li>
+    </ul>
+
+    <h2>5. 情報の使用目的</h2>
+    <p>収集した情報（クラッシュログ等）は以下の目的でのみ使用します：</p>
+    <ul>
+        <li>アプリのクラッシュやエラーの検出と修正</li>
+        <li>アプリの安定性とパフォーマンスの向上</li>
+    </ul>
+
+    <h2>6. データの保管と管理</h2>
+    <p>クラッシュログは Google Firebase のサーバーに保管され、Google のセキュリティポリシーに従って管理されます。詳細は <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase のプライバシーポリシー</a>をご確認ください。</p>
+    <p>体重データはすべて端末内または Health Connect にのみ保存されます。</p>
+
+    <h2>7. データの削除</h2>
+    <p>Firebase Crashlytics で収集されたデータは、サービスの仕様上、ユーザーが個別に削除することはできません。データは一定期間後に自動的に削除されます。</p>
+    <p>体重データは、本アプリまたは Health Connect の管理画面からいつでも削除できます。</p>
+
+    <h2>8. 第三者への提供</h2>
+    <p>本アプリは、収集した情報を以下の第三者サービスと共有します：</p>
+    <ul>
+        <li>Google Firebase（クラッシュレポート収集・分析）</li>
+    </ul>
+    <p>これら以外の第三者に情報を販売、譲渡、共有することはありません。</p>
+
+    <h2>9. プライバシーポリシーの変更</h2>
+    <p>本プライバシーポリシーは、必要に応じて変更されることがあります。重要な変更がある場合は、本ページで通知します。</p>
+
+    <h2>10. お問い合わせ</h2>
+    <p>本プライバシーポリシーに関するご質問は、GitHub の <a href="https://github.com/adzumag/TechnicalWeightAnalysis/issues" target="_blank">Issues ページ</a>よりお問い合わせください。</p>
+</body>
+</html>
